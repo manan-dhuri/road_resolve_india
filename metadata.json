@@ -1,0 +1,7 @@
+{
+  "name": "RoadResolve India",
+  "description": "Identify local authorities and draft road repair complaints instantly.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
